@@ -1,41 +1,41 @@
 @font-face {
   font-family: "Bitter";
-  src: url("/assets/fonts/Bitter-Regular.ttf") format("truetype");
+  src: url("../fonts/Bitter-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Bitter";
-  src: url("/assets/fonts/Bitter-Italic.ttf") format("truetype");
+  src: url("../fonts/Bitter-Italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: "Bitter";
-  src: url("/assets/fonts/Bitter-SemiBold.ttf") format("truetype");
+  src: url("../fonts/Bitter-SemiBold.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Bitter";
-  src: url("/assets/fonts/Bitter-SemiBoldItalic.ttf") format("truetype");
+  src: url("../fonts/Bitter-SemiBoldItalic.ttf") format("truetype");
   font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: "Source Sans 3";
-  src: url("/assets/fonts/SourceSans3-Regular.ttf") format("truetype");
+  src: url("../fonts/SourceSans3-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Source Sans 3";
-  src: url("/assets/fonts/SourceSans3-Italic.ttf") format("truetype");
+  src: url("../fonts/SourceSans3-Italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -138,7 +138,7 @@ body {
   font-size: 1rem;
   line-height: 1.65;
   background-color: var(--beige);
-  background-image: url("/assets/images/papierstruktur.webp");
+  background-image: url("../images/papierstruktur.webp");
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
