@@ -326,26 +326,31 @@ li { margin-bottom: 0.4rem; }
   width: 100%;
   height: auto;
 }
-.stein-1 { top: 35%; left: 25%; width: 35%; }
-.stein-2 { top: 0%; left: 0%; width: 60%; }
+.stein-1 { top: 0%; left: 0%; width: 60%; }
+.stein-2 { top: 35%; left: 25%; width: 35%; }
 .stein-3 { top: 15%; left: 55%; width: 45%; }
 .mosaik-stein:hover { transform: translateY(-2px); filter: brightness(1.05); }
 
+.stein-caption {
+  position: absolute;
+  left: 20%;
+  right: 20%;
+  top: 50%;
+  transform: translateY(-50%);
+}
 .stein-label,
 .stein-text {
-  position: absolute;
-  left: 12%;
-  right: 12%;
+  display: block;
   color: #fff;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85), 0 0 12px rgba(0, 0, 0, 0.5);
 }
 .stein-label {
-  bottom: 24%;
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 1.35rem;
+  margin-bottom: 0.2rem;
 }
-.stein-text { bottom: 6%; font-size: 0.9rem; }
+.stein-text { font-size: 0.9rem; line-height: 1.35; }
 
 /* Morgengold ist hell: dunkle Schrift für lesbaren Kontrast. */
 .stein-gesellschaft .stein-label,
@@ -353,9 +358,8 @@ li { margin-bottom: 0.4rem; }
   color: #4a3108;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
-/* Der Hoffnungsgrün-Stein läuft nach unten spitz zu. */
-.stein-unterstuetzende .stein-label { bottom: 34%; }
-.stein-unterstuetzende .stein-text { bottom: 16%; }
+/* Der Hoffnungsgrün-Stein läuft nach unten spitz zu: Beschriftung etwas höher. */
+.stein-unterstuetzende .stein-caption { top: 42%; }
 
 .button {
   display: inline-block;
