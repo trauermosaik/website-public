@@ -326,9 +326,9 @@ li { margin-bottom: 0.4rem; }
   width: 100%;
   height: auto;
 }
-.stein-1 { top: 26%; left: 18%; width: 42%; }
-.stein-2 { top: 6%; left: 27%; width: 42%; }
-.stein-3 { top: 0%; left: 50%; width: 50%; }
+.stein-1 { top: 35%; left: 25%; width: 35%; }
+.stein-2 { top: 0%; left: 0%; width: 60%; }
+.stein-3 { top: 15%; left: 55%; width: 45%; }
 .mosaik-stein:hover { transform: translateY(-2px); filter: brightness(1.05); }
 
 .stein-label,
