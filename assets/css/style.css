@@ -150,8 +150,9 @@ a {
   color: var(--akzent-ink);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
+  transition: color 0.2s ease;
 }
-a:hover { color: var(--akzent); }
+a:not(.button):hover { color: var(--akzent); }
 
 :focus-visible {
   outline: 3px solid var(--akzent);
@@ -247,8 +248,6 @@ p { margin: 0 0 1rem; }
 ul, ol { padding-left: 1.2rem; }
 li { margin-bottom: 0.4rem; }
 
-.lead { color: var(--muted); font-size: 1.15rem; }
-
 .card-grid {
   display: grid;
   gap: 1rem;
@@ -319,33 +318,44 @@ li { margin-bottom: 0.4rem; }
   display: block;
   height: auto;
   text-decoration: none;
+  transform-origin: center;
   transition: transform 0.2s ease, filter 0.2s ease;
 }
 .mosaik-stein img {
   display: block;
   width: 100%;
   height: auto;
+  transform-origin: center;
+  transition: transform 0.2s ease;
 }
-.stein-1 { top: 26%; left: 18%; width: 42%; }
-.stein-2 { top: 6%; left: 27%; width: 42%; }
-.stein-3 { top: 0%; left: 50%; width: 50%; }
-.mosaik-stein:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.stein-1 { top: 0%; left: 0%; width: 60%; transform-origin: 80% 100%; }
+.stein-2 { top: 35%; left: 25%; width: 35%; transform-origin: 70% 25%; }
+.stein-3 { top: 15%; left: 55%; width: 45%; transform-origin: 0% 60%; }
+.mosaik-stein:hover { transform: scale(1.05); filter: brightness(1.05); }
+.stein-1:hover img { transform: rotate(-5deg); }
+.stein-2:hover img,
+.stein-3:hover img { transform: rotate(5deg); }
 
+.stein-caption {
+  position: absolute;
+  left: 20%;
+  right: 20%;
+  top: 50%;
+  transform: translateY(-50%);
+}
 .stein-label,
 .stein-text {
-  position: absolute;
-  left: 12%;
-  right: 12%;
+  display: block;
   color: #fff;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85), 0 0 12px rgba(0, 0, 0, 0.5);
 }
 .stein-label {
-  bottom: 24%;
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 1.35rem;
+  margin-bottom: 0.2rem;
 }
-.stein-text { bottom: 6%; font-size: 0.9rem; }
+.stein-text { font-size: 1rem; line-height: 1.35; }
 
 /* Morgengold ist hell: dunkle Schrift für lesbaren Kontrast. */
 .stein-gesellschaft .stein-label,
@@ -353,9 +363,10 @@ li { margin-bottom: 0.4rem; }
   color: #4a3108;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
-/* Der Hoffnungsgrün-Stein läuft nach unten spitz zu. */
-.stein-unterstuetzende .stein-label { bottom: 34%; }
-.stein-unterstuetzende .stein-text { bottom: 16%; }
+/* Feinjustierung der Beschriftung pro Stein (Werte relativ zur Steingröße). */
+.stein-1 .stein-caption { top: 45%; }
+.stein-2 .stein-caption { top: 55%; }
+.stein-3 .stein-caption { top: 52%; left: 15%; right: 25%; }
 
 .button {
   display: inline-block;
@@ -367,8 +378,14 @@ li { margin-bottom: 0.4rem; }
   font: inherit;
   text-decoration: none;
   cursor: pointer;
+  transition: filter 0.2s ease, translate 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
 }
-.button:hover { background: var(--akzent-ink); color: #fff; }
+.button:hover {
+  filter: brightness(1.2);
+  translate: 0 -2px;
+  box-shadow: 0 4px 6px rgb(0 0 0 / 30%);
+}
 .button-secondary {
   background: transparent;
   border: 1px solid var(--akzent);
@@ -462,6 +479,9 @@ code {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  a,
   .mosaik-stein,
-  .site-nav a { transition: none; }
+  .mosaik-stein img,
+  .site-nav a,
+  .button { transition: none; }
 }
