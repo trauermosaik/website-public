@@ -319,17 +319,23 @@ li { margin-bottom: 0.4rem; }
   display: block;
   height: auto;
   text-decoration: none;
+  transform-origin: center;
   transition: transform 0.2s ease, filter 0.2s ease;
 }
 .mosaik-stein img {
   display: block;
   width: 100%;
   height: auto;
+  transform-origin: center;
+  transition: transform 0.2s ease;
 }
 .stein-1 { top: 0%; left: 0%; width: 60%; }
 .stein-2 { top: 35%; left: 25%; width: 35%; }
 .stein-3 { top: 15%; left: 55%; width: 45%; }
-.mosaik-stein:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.mosaik-stein:hover { transform: scale(1.05); filter: brightness(1.05); }
+.stein-1:hover img { transform: rotate(-5deg); }
+.stein-2:hover img,
+.stein-3:hover img { transform: rotate(5deg); }
 
 .stein-caption {
   position: absolute;
@@ -350,7 +356,7 @@ li { margin-bottom: 0.4rem; }
   font-size: 1.35rem;
   margin-bottom: 0.2rem;
 }
-.stein-text { font-size: 0.9rem; line-height: 1.35; }
+.stein-text { font-size: 1rem; line-height: 1.35; }
 
 /* Morgengold ist hell: dunkle Schrift für lesbaren Kontrast. */
 .stein-gesellschaft .stein-label,
@@ -467,5 +473,6 @@ code {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .mosaik-stein,
+  .mosaik-stein img,
   .site-nav a { transition: none; }
 }
