@@ -184,6 +184,25 @@ collections:
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
 
+      - file: "content/satzung.md"
+        label: "Satzung"
+        name: "satzung"
+        fields:
+          - { label: "Layout", name: "layout", widget: "hidden", default: "layout.njk" }
+          - label: "Farbton"
+            name: "farbton"
+            widget: "select"
+            default: "allgemein"
+            options:
+              - { label: "Allgemein – Nachtpetrol", value: "allgemein" }
+              - { label: "Gesellschaft – Morgengold", value: "gesellschaft" }
+              - { label: "Trauernde – Erdrot", value: "trauernde" }
+              - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
+          - { label: "Titel", name: "title", widget: "string" }
+          - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
+          - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
+          - { label: "Hauptinhalt", name: "body", widget: "markdown" }
+
       - file: "content/neuigkeiten.md"
         label: "Neuigkeiten (Übersicht)"
         name: "neuigkeiten"
