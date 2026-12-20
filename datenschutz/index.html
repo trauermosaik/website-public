@@ -5,7 +5,7 @@
     <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutz – Trauermosaik e.V. | Trauer sichtbar machen | Trauermosaik</title>
-  <meta name="robots" content="noindex, nofollow">
+  
   
   <meta name="description" content="Hinweise zum Datenschutz auf trauermosaik.de.">
   
@@ -25,6 +25,38 @@
       </a>
 
       
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+
+
+
+<nav id="hauptnav" class="site-nav" aria-label="Hauptnavigation">
+  
+    
+    <a class="nav-allgemein" href="/">Start</a>
+  
+    
+    <a class="nav-allgemein" href="/neuigkeiten/">Neuigkeiten</a>
+  
+    
+    <a class="nav-trauernde" href="/begegnung/">Begegnung für Trauernde</a>
+  
+    
+    <a class="nav-gesellschaft" href="/trauerinsgespraechbringen/">Trauer ins Gespräch bringen</a>
+  
+    
+    <a class="nav-unterstuetzende" href="/unterstuetzen/">Unterstützen</a>
+  
+    
+    <a class="nav-allgemein" href="/ueber-uns/">Über uns</a>
+  
+    
+    <a class="nav-allgemein" href="/termine/">Termine</a>
+  
+    
+    <a class="nav-allgemein" href="/kontakt/">Kontakt</a>
+  
+</nav>
+
 
     </div>
   </header>
@@ -32,12 +64,11 @@
 
   <main id="inhalt" class="wrap" tabindex="-1">
     
-      
-<article class="page">
-  <header class="page-header">
-    <h1>Datenschutzerklärung</h1>
-  </header>
-  <p>Der Schutz deiner Daten ist uns wichtig. Hier erklären wir, welche Daten beim Besuch dieser Webseite verarbeitet werden:</p>
+    <article class="page">
+      <header class="page-header">
+        <h1>Datenschutzerklärung</h1>
+      </header>
+      <p>Der Schutz deiner Daten ist uns wichtig. Hier erklären wir, welche Daten beim Besuch dieser Webseite verarbeitet werden:</p>
 <h2>Verantwortlicher</h2>
 <p>Trauermosaik e.V.<br>
 Beethovenstr. 5<br>
@@ -85,9 +116,7 @@ https://www.baden-wuerttemberg.datenschutz.de</p>
 <h2>Stand</h2>
 <p>Dezember 2026</p>
 
-</article>
-
-
+    </article>
     
   </main>
 
@@ -98,13 +127,25 @@ https://www.baden-wuerttemberg.datenschutz.de</p>
         <a href="/impressum/">Impressum</a>
         <a href="/datenschutz/">Datenschutz</a>
         <a href="/satzung/">Satzung</a>
-        
+        <a href="/kontakt/">Kontakt</a>
       </nav>
-      
+      <nav aria-label="Social Media"><a href="https://www.instagram.com/trauermosaik/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
     </div>
   </footer>
 
 
+  
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".site-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", () => {
+        const offen = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!offen));
+        nav.classList.toggle("is-open", !offen);
+      });
+    }
+  </script>
   
 </body>
 </html>

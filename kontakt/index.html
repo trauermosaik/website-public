@@ -4,10 +4,10 @@
 <head>
     <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trauermosaik – Webseite im Aufbau</title>
-  <meta name="robots" content="noindex, nofollow">
+  <title>Kontakt – Trauermosaik e.V. | Trauer sichtbar machen | Trauermosaik</title>
   
-  <meta name="description" content="Die Webseite von Trauermosaik befindet sich im Aufbau.">
+  
+  <meta name="description" content="Wir freuen uns jederzeit bei Fragen, Rückmeldungen oder weitere Anliegen über deine Kontaktaufnahme.">
   
   <link rel="icon" href="/assets/images/favicon-16.png" sizes="16x16">
   <link rel="icon" href="/assets/images/favicon-32.png" sizes="32x32">
@@ -25,6 +25,38 @@
       </a>
 
       
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+
+
+
+<nav id="hauptnav" class="site-nav" aria-label="Hauptnavigation">
+  
+    
+    <a class="nav-allgemein" href="/">Start</a>
+  
+    
+    <a class="nav-allgemein" href="/neuigkeiten/">Neuigkeiten</a>
+  
+    
+    <a class="nav-trauernde" href="/begegnung/">Begegnung für Trauernde</a>
+  
+    
+    <a class="nav-gesellschaft" href="/trauerinsgespraechbringen/">Trauer ins Gespräch bringen</a>
+  
+    
+    <a class="nav-unterstuetzende" href="/unterstuetzen/">Unterstützen</a>
+  
+    
+    <a class="nav-allgemein" href="/ueber-uns/">Über uns</a>
+  
+    
+    <a class="nav-allgemein" href="/termine/">Termine</a>
+  
+    
+    <a class="nav-allgemein" href="/kontakt/" aria-current="page">Kontakt</a>
+  
+</nav>
+
 
     </div>
   </header>
@@ -32,15 +64,15 @@
 
   <main id="inhalt" class="wrap" tabindex="-1">
     
-      
-<article class="page">
-  <header class="page-header">
-    <h1>Webseite befindet sich im Aufbau</h1>
-  </header>
-  <p>Wir arbeiten derzeit an unserem Internetauftritt. Bitte schauen Sie in Kürze wieder vorbei.</p>
-</article>
+    <article class="page">
+      <header class="page-header">
+        <h1>Kontakt</h1>
+      </header>
+      <p>Du hast eine Frage zu unseren Angeboten, möchtest etwas mitgestalten oder einfach Hallo sagen? Schreib uns gerne!</p>
+<p>Wir sind unter folgender Mailadresse für dich erreichbar: <a href="mailto:hallo@trauermosaik.de">hallo@trauermosaik.de</a></p>
+<p>Wenn du spezifische Fragen zu unseren Begegnungsformaten hast, kannst du uns auch direkt über die nachfolgende Mailadresse kontaktieren: <a href="mailto:begegnung@trauermosaik.de">begegnung@trauermosaik.de</a></p>
 
-
+    </article>
     
   </main>
 
@@ -51,13 +83,25 @@
         <a href="/impressum/">Impressum</a>
         <a href="/datenschutz/">Datenschutz</a>
         <a href="/satzung/">Satzung</a>
-        
+        <a href="/kontakt/">Kontakt</a>
       </nav>
-      
+      <nav aria-label="Social Media"><a href="https://www.instagram.com/trauermosaik/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
     </div>
   </footer>
 
 
+  
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".site-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", () => {
+        const offen = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!offen));
+        nav.classList.toggle("is-open", !offen);
+      });
+    }
+  </script>
   
 </body>
 </html>

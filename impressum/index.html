@@ -5,7 +5,7 @@
     <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Impressum – Trauermosaik e.V. | Trauer sichtbar machen | Trauermosaik</title>
-  <meta name="robots" content="noindex, nofollow">
+  
   
   <meta name="description" content="Impressum von Trauermosaik e.V., Muggensturm.">
   
@@ -25,6 +25,38 @@
       </a>
 
       
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+
+
+
+<nav id="hauptnav" class="site-nav" aria-label="Hauptnavigation">
+  
+    
+    <a class="nav-allgemein" href="/">Start</a>
+  
+    
+    <a class="nav-allgemein" href="/neuigkeiten/">Neuigkeiten</a>
+  
+    
+    <a class="nav-trauernde" href="/begegnung/">Begegnung für Trauernde</a>
+  
+    
+    <a class="nav-gesellschaft" href="/trauerinsgespraechbringen/">Trauer ins Gespräch bringen</a>
+  
+    
+    <a class="nav-unterstuetzende" href="/unterstuetzen/">Unterstützen</a>
+  
+    
+    <a class="nav-allgemein" href="/ueber-uns/">Über uns</a>
+  
+    
+    <a class="nav-allgemein" href="/termine/">Termine</a>
+  
+    
+    <a class="nav-allgemein" href="/kontakt/">Kontakt</a>
+  
+</nav>
+
 
     </div>
   </header>
@@ -32,12 +64,11 @@
 
   <main id="inhalt" class="wrap" tabindex="-1">
     
-      
-<article class="page">
-  <header class="page-header">
-    <h1>Impressum</h1>
-  </header>
-  <h2>Angaben gemäß § 5 DDG</h2>
+    <article class="page">
+      <header class="page-header">
+        <h1>Impressum</h1>
+      </header>
+      <h2>Angaben gemäß § 5 DDG</h2>
 <p>Trauermosaik e.V.<br>
 Beethovenstr. 5<br>
 76461 Muggensturm<br>
@@ -62,9 +93,7 @@ Beethovenstr. 5<br>
 <h2>Bildnachweise</h2>
 <p>Logo, Mosaikbilder und Hintergrundstruktur: Kristina Möckel (https://www.linkedin.com/in/kristinamoeckel/).</p>
 
-</article>
-
-
+    </article>
     
   </main>
 
@@ -75,13 +104,25 @@ Beethovenstr. 5<br>
         <a href="/impressum/">Impressum</a>
         <a href="/datenschutz/">Datenschutz</a>
         <a href="/satzung/">Satzung</a>
-        
+        <a href="/kontakt/">Kontakt</a>
       </nav>
-      
+      <nav aria-label="Social Media"><a href="https://www.instagram.com/trauermosaik/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
     </div>
   </footer>
 
 
+  
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".site-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", () => {
+        const offen = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!offen));
+        nav.classList.toggle("is-open", !offen);
+      });
+    }
+  </script>
   
 </body>
 </html>

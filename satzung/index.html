@@ -5,7 +5,7 @@
     <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Satzung – Trauermosaik e.V. | Trauer sichtbar machen | Trauermosaik</title>
-  <meta name="robots" content="noindex, nofollow">
+  
   
   <meta name="description" content="Satzung von Trauermosaik e.V., Muggensturm.">
   
@@ -25,6 +25,38 @@
       </a>
 
       
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+
+
+
+<nav id="hauptnav" class="site-nav" aria-label="Hauptnavigation">
+  
+    
+    <a class="nav-allgemein" href="/">Start</a>
+  
+    
+    <a class="nav-allgemein" href="/neuigkeiten/">Neuigkeiten</a>
+  
+    
+    <a class="nav-trauernde" href="/begegnung/">Begegnung für Trauernde</a>
+  
+    
+    <a class="nav-gesellschaft" href="/trauerinsgespraechbringen/">Trauer ins Gespräch bringen</a>
+  
+    
+    <a class="nav-unterstuetzende" href="/unterstuetzen/">Unterstützen</a>
+  
+    
+    <a class="nav-allgemein" href="/ueber-uns/">Über uns</a>
+  
+    
+    <a class="nav-allgemein" href="/termine/">Termine</a>
+  
+    
+    <a class="nav-allgemein" href="/kontakt/">Kontakt</a>
+  
+</nav>
+
 
     </div>
   </header>
@@ -32,12 +64,11 @@
 
   <main id="inhalt" class="wrap" tabindex="-1">
     
-      
-<article class="page">
-  <header class="page-header">
-    <h1>Satzung</h1>
-  </header>
-  <p><em>Stand: 12.11.2026</em></p>
+    <article class="page">
+      <header class="page-header">
+        <h1>Satzung</h1>
+      </header>
+      <p><em>Stand: 12.11.2026</em></p>
 <h2>§ 1 Name, Sitz und Geschäftsjahr</h2>
 <p>(1) Der Verein führt den Namen &quot;Trauermosaik&quot; und soll (bei Vereinsgründung) in das Vereinsregister eingetragen werden. Nach der Eintragung in das Vereinsregister trägt er den Zusatz &quot;e.V.&quot;</p>
 <p>(2) Der Verein hat seinen Sitz in Muggensturm.</p>
@@ -188,9 +219,7 @@
 <h2>§ 14 Salvatorische Klausel</h2>
 <p>(1) Sollte eine Bestimmung dieser Satzung unwirksam sein oder werden, so bleibt die Wirksamkeit der übrigen Bestimmungen unberührt. Die unwirksame Bestimmung ist durch eine wirksame zu ersetzen, die dem Zweck der unwirksamen am nächsten kommt.</p>
 
-</article>
-
-
+    </article>
     
   </main>
 
@@ -201,13 +230,25 @@
         <a href="/impressum/">Impressum</a>
         <a href="/datenschutz/">Datenschutz</a>
         <a href="/satzung/">Satzung</a>
-        
+        <a href="/kontakt/">Kontakt</a>
       </nav>
-      
+      <nav aria-label="Social Media"><a href="https://www.instagram.com/trauermosaik/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
     </div>
   </footer>
 
 
+  
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".site-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", () => {
+        const offen = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!offen));
+        nav.classList.toggle("is-open", !offen);
+      });
+    }
+  </script>
   
 </body>
 </html>
