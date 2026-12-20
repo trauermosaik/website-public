@@ -329,9 +329,9 @@ li { margin-bottom: 0.4rem; }
   transform-origin: center;
   transition: transform 0.2s ease;
 }
-.stein-1 { top: 0%; left: 0%; width: 60%; }
-.stein-2 { top: 35%; left: 25%; width: 35%; }
-.stein-3 { top: 15%; left: 55%; width: 45%; }
+.stein-1 { top: 0%; left: 0%; width: 60%; transform-origin: 80% 100%; }
+.stein-2 { top: 35%; left: 25%; width: 35%; transform-origin: 70% 25%; }
+.stein-3 { top: 15%; left: 55%; width: 45%; transform-origin: 0% 60%; }
 .mosaik-stein:hover { transform: scale(1.05); filter: brightness(1.05); }
 .stein-1:hover img { transform: rotate(-5deg); }
 .stein-2:hover img,
