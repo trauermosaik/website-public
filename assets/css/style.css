@@ -264,6 +264,48 @@ li { margin-bottom: 0.4rem; }
 }
 .card p:last-child { margin-bottom: 0; }
 
+/* Porträts der Menschen hinter dem Verein: Foto über Name, Rolle und Text. */
+.person-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  margin: 1.5rem 0;
+}
+.person {
+  padding: 1.25rem;
+  background: var(--surface-translucent);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--akzent);
+  border-radius: var(--radius);
+}
+.person-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: calc(var(--radius) - 4px);
+  background: var(--akzent-soft);
+}
+.person h3 { margin: 1rem 0 0; }
+.person-role {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.person p:last-child { margin-bottom: 0; }
+
+@media (max-width: 55.99rem) {
+  .person-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 31.99rem) {
+  .person-grid {
+    grid-template-columns: 1fr;
+    max-width: 28rem;
+    margin-inline: auto;
+  }
+}
+
 /* Gemeinsame Szene: die drei Steine liegen absolut übereinander und wachsen zu einem Bild zusammen. */
 .mosaik-szene {
   position: relative;
@@ -275,7 +317,6 @@ li { margin-bottom: 0.4rem; }
 .mosaik-stein {
   position: absolute;
   display: block;
-  width: 42%;
   height: auto;
   text-decoration: none;
   transition: transform 0.2s ease, filter 0.2s ease;
@@ -285,9 +326,9 @@ li { margin-bottom: 0.4rem; }
   width: 100%;
   height: auto;
 }
-.stein-1 { top: 2%; left: 0%; }
-.stein-2 { top: 6%; left: 27%; }
-.stein-3 { top: 0%; left: 56%; }
+.stein-1 { top: 26%; left: 18%; width: 42%; }
+.stein-2 { top: 6%; left: 27%; width: 42%; }
+.stein-3 { top: 0%; left: 50%; width: 50%; }
 .mosaik-stein:hover { transform: translateY(-2px); filter: brightness(1.05); }
 
 .stein-label,
