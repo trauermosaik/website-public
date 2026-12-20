@@ -151,7 +151,7 @@ a {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
 }
-a:hover { color: var(--akzent); }
+a:not(.button):hover { color: var(--akzent); }
 
 :focus-visible {
   outline: 3px solid var(--akzent);
@@ -377,9 +377,14 @@ li { margin-bottom: 0.4rem; }
   font: inherit;
   text-decoration: none;
   cursor: pointer;
-  transition: filter 0.2s ease, background-color 0.2s ease;
+  transition: filter 0.2s ease, translate 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
 }
-.button:hover { filter: brightness(1.15); }
+.button:hover {
+  filter: brightness(1.2);
+  translate: 0 -2px;
+  box-shadow: 0 4px 6px rgb(0 0 0 / 30%);
+}
 .button-secondary {
   background: transparent;
   border: 1px solid var(--akzent);
