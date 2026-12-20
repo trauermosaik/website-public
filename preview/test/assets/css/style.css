@@ -377,8 +377,9 @@ li { margin-bottom: 0.4rem; }
   font: inherit;
   text-decoration: none;
   cursor: pointer;
+  transition: filter 0.2s ease, background-color 0.2s ease;
 }
-.button:hover { background: var(--akzent-ink); color: #fff; }
+.button:hover { filter: brightness(1.15); }
 .button-secondary {
   background: transparent;
   border: 1px solid var(--akzent);
@@ -474,5 +475,6 @@ code {
   html { scroll-behavior: auto; }
   .mosaik-stein,
   .mosaik-stein img,
-  .site-nav a { transition: none; }
+  .site-nav a,
+  .button { transition: none; }
 }
