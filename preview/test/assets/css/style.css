@@ -247,8 +247,6 @@ p { margin: 0 0 1rem; }
 ul, ol { padding-left: 1.2rem; }
 li { margin-bottom: 0.4rem; }
 
-.lead { color: var(--muted); font-size: 1.15rem; }
-
 .card-grid {
   display: grid;
   gap: 1rem;

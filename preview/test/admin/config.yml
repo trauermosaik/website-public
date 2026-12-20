@@ -27,7 +27,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -47,7 +46,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -67,7 +65,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -87,7 +84,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -107,7 +103,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -127,7 +122,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -148,7 +142,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -168,7 +161,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -188,7 +180,6 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
           - { label: "Hauptinhalt", name: "body", widget: "markdown" }
@@ -208,9 +199,9 @@ collections:
               - { label: "Trauernde – Erdrot", value: "trauernde" }
               - { label: "Unterstützende – Hoffnungsgrün", value: "unterstuetzende" }
           - { label: "Titel", name: "title", widget: "string" }
-          - { label: "Einleitungstext", name: "lead", widget: "text", required: false }
           - { label: "SEO Meta Titel", name: "meta_title", widget: "string", required: false }
           - { label: "SEO Meta Beschreibung", name: "meta_description", widget: "text", required: false }
+          - { label: "Hauptinhalt", name: "body", widget: "markdown" }
 
   - name: "news"
     label: "Neuigkeiten / Blog"
