@@ -150,6 +150,7 @@ a {
   color: var(--akzent-ink);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
+  transition: color 0.2s ease;
 }
 a:not(.button):hover { color: var(--akzent); }
 
@@ -478,6 +479,7 @@ code {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  a,
   .mosaik-stein,
   .mosaik-stein img,
   .site-nav a,
