@@ -306,6 +306,7 @@ li { margin-bottom: 0.4rem; }
 }
 
 /* Gemeinsame Szene: die drei Steine liegen absolut übereinander und wachsen zu einem Bild zusammen. */
+.mosaik-rahmen { width: 100%; }
 .mosaik-szene {
   position: relative;
   width: 100%;
@@ -367,6 +368,31 @@ li { margin-bottom: 0.4rem; }
 .stein-1 .stein-caption { top: 45%; }
 .stein-2 .stein-caption { top: 55%; }
 .stein-3 .stein-caption { top: 52%; left: 15%; right: 25%; }
+
+@media (max-width: 55.99rem) {
+  /* Schmale Displays: die gesamte Szene im Uhrzeigersinn drehen, die Texte zurück. */
+  .mosaik-rahmen {
+    position: relative;
+    aspect-ratio: 1 / 2;
+    margin: 2rem 0;
+  }
+  .mosaik-szene {
+    position: absolute;
+    width: 200%;
+    height: 50%;
+    left: -50%;
+    top: 25%;
+    margin: 0;
+    transform: rotate(90deg);
+  }
+  .mosaik-szene .stein-caption {
+    left: 32%;
+    right: 32%;
+    transform: translateY(-50%) rotate(-90deg);
+  }
+  .mosaik-szene .stein-2 .stein-caption { left: 20%; right: 20%; }
+  .mosaik-szene .stein-3 .stein-caption { left: 25%; right: 25%; }
+}
 
 .button {
   display: inline-block;
