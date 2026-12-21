@@ -406,27 +406,48 @@ li { margin-bottom: 0.4rem; }
   .mosaik-szene .stein-3 .stein-caption { left: 25%; right: 25%; }
 }
 
-/* Scroll-Animation für Touch-Geräte: 0 % = Szene erscheint, 50 % = mittig, 100 % = draußen. */
+/* Scroll-Animation für Touch-Geräte: nur im mittleren Halb-Fenster (25 %–75 %), Extrema bei zentrierter Szene. */
 @keyframes mosaik-scroll-touch {
-  0% { transform: rotate(-10deg) scale(1.2); opacity: 0; }
-  12.5% { transform: rotate(-8.75deg) scale(1.1125); opacity: 0.44; }
-  25% { transform: rotate(-5deg) scale(1.05); opacity: 0.75; }
-  37.5% { transform: rotate(-1.25deg) scale(1.0125); opacity: 0.94; }
+  0% { transform: rotate(-20deg) scale(1.2); opacity: 0; }
+  12.5% { transform: rotate(-15deg) scale(1.1125); opacity: 0.44; }
+  25% { transform: rotate(-10deg) scale(1.05); opacity: 0.75; }
+  37.5% { transform: rotate(-5deg) scale(1.0125); opacity: 0.94; }
   50% { transform: rotate(0deg) scale(1); opacity: 1; }
-  62.5% { transform: rotate(1.25deg) scale(1.0125); opacity: 0.94; }
-  75% { transform: rotate(5deg) scale(1.05); opacity: 0.75; }
-  87.5% { transform: rotate(8.75deg) scale(1.1125); opacity: 0.44; }
-  100% { transform: rotate(10deg) scale(1.2); opacity: 0; }
+  62.5% { transform: rotate(5deg) scale(1.0125); opacity: 0.94; }
+  75% { transform: rotate(10deg) scale(1.05); opacity: 0.75; }
+  87.5% { transform: rotate(15deg) scale(1.1125); opacity: 0.44; }
+  100% { transform: rotate(20deg) scale(1.2); opacity: 0; }
+}
+@keyframes mosaik-scroll-touch-inverse {
+  0% { transform: rotate(20deg) scale(1.2); opacity: 0; }
+  12.5% { transform: rotate(15deg) scale(1.1125); opacity: 0.44; }
+  25% { transform: rotate(10deg) scale(1.05); opacity: 0.75; }
+  37.5% { transform: rotate(5deg) scale(1.0125); opacity: 0.94; }
+  50% { transform: rotate(0deg) scale(1); opacity: 1; }
+  62.5% { transform: rotate(-5deg) scale(1.0125); opacity: 0.94; }
+  75% { transform: rotate(-10deg) scale(1.05); opacity: 0.75; }
+  87.5% { transform: rotate(-15deg) scale(1.1125); opacity: 0.44; }
+  100% { transform: rotate(-20deg) scale(1.2); opacity: 0; }
 }
 @keyframes mosaik-caption-touch {
-  0% { transform: translateY(-50%) rotate(10deg); }
+  0% { transform: translateY(-50%) rotate(20deg); }
   50% { transform: translateY(-50%) rotate(0deg); }
-  100% { transform: translateY(-50%) rotate(-10deg); }
+  100% { transform: translateY(-50%) rotate(-20deg); }
+}
+@keyframes mosaik-caption-touch-inverse {
+  0% { transform: translateY(-50%) rotate(-20deg); }
+  50% { transform: translateY(-50%) rotate(0deg); }
+  100% { transform: translateY(-50%) rotate(20deg); }
 }
 @keyframes mosaik-caption-touch-portrait {
-  0% { transform: translateY(-50%) rotate(-80deg); }
+  0% { transform: translateY(-50%) rotate(-70deg); }
   50% { transform: translateY(-50%) rotate(-90deg); }
-  100% { transform: translateY(-50%) rotate(-100deg); }
+  100% { transform: translateY(-50%) rotate(-110deg); }
+}
+@keyframes mosaik-caption-touch-portrait-inverse {
+  0% { transform: translateY(-50%) rotate(-110deg); }
+  50% { transform: translateY(-50%) rotate(-90deg); }
+  100% { transform: translateY(-50%) rotate(-70deg); }
 }
 
 @media (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
@@ -441,23 +462,26 @@ li { margin-bottom: 0.4rem; }
       animation-timing-function: linear;
       animation-fill-mode: both;
       animation-timeline: --mosaik-scroll;
-      animation-range: cover 0% cover 100%;
+      animation-range: cover 25% cover 75%;
       will-change: transform, opacity;
     }
+    .stein-1 .stein-scroll { animation-name: mosaik-scroll-touch-inverse; }
     .mosaik-szene .stein-caption {
       animation-name: mosaik-caption-touch;
       animation-duration: auto;
       animation-timing-function: linear;
       animation-fill-mode: both;
       animation-timeline: --mosaik-scroll;
-      animation-range: cover 0% cover 100%;
+      animation-range: cover 25% cover 75%;
     }
+    .mosaik-szene .stein-1 .stein-caption { animation-name: mosaik-caption-touch-inverse; }
   }
 }
 
 @media (hover: none) and (pointer: coarse) and (max-width: 55.99rem) and (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .mosaik-szene .stein-caption { animation-name: mosaik-caption-touch-portrait; }
+    .mosaik-szene .stein-1 .stein-caption { animation-name: mosaik-caption-touch-portrait-inverse; }
   }
 }
 
